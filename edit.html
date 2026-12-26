@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Clip</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-link">My Clips</a>
+      <a href="index.html" class="nav-link">All Clips</a>
+      <a href="create.html" class="nav-link">Create Clip</a>
+    </nav>
+  </header>
+
+  <div class="form-page">
+    <div class="form-card">
+      <h1 class="form-title">Edit clip</h1>
+      <form id="clipForm" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="artist">Artist name</label>
+          <input class="form-input" type="text" id="artist" name="artist" placeholder="Text..." required minlength="2" maxlength="80">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="song">Song title</label>
+          <input class="form-input" type="text" id="song" name="song" placeholder="Text..." required minlength="1" maxlength="120">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="duration">Duration (seconds)</label>
+          <input class="form-input" type="number" id="duration" name="duration" placeholder="200" required min="1" max="3600" step="1">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="views">YouTube views</label>
+          <input class="form-input" type="number" id="views" name="views" placeholder="1000000" required min="0" step="1">
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-submit">Save changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <h3 class="modal-title" id="modalTitle">Title</h3>
+      <p class="modal-body" id="modalBody">Message</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-modal btn-modal-ok" id="modalOk">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/form.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", initEditForm);
+  </script>
+</body>
+</html>
