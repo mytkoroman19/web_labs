@@ -1,0 +1,267 @@
+header {
+    padding: 36px 0 10px;
+    position: relative;
+    z-index: 100;
+    background: #fff;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #0B132A;
+    flex-shrink: 0;
+}
+
+.logo b {
+    font-weight: 700;
+}
+
+.logo img {
+    width: 35px;
+    height: 36px;
+}
+
+.nav-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 110;
+    position: relative;
+}
+
+.burger span {
+    display: block;
+    width: 24px;
+    height: 2.5px;
+    background-color: #0B132A;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    position: absolute;
+}
+
+.burger span:nth-child(1) {
+    transform: translateY(-7px);
+}
+
+.burger span:nth-child(3) {
+    transform: translateY(7px);
+}
+
+.nav-toggle:checked ~ .burger span:nth-child(1) {
+    transform: translateY(0) rotate(45deg);
+}
+
+.nav-toggle:checked ~ .burger span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle:checked ~ .burger span:nth-child(3) {
+    transform: translateY(0) rotate(-45deg);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: #4F5665;
+    font-size: 16px;
+    font-weight: 400;
+    transition: color 0.25s ease;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #F53838;
+    transition: width 0.3s ease;
+    border-radius: 1px;
+}
+
+.nav-links a:hover {
+    color: #F53838;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.btn-signin {
+    font-family: 'Rubik', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0B132A;
+    transition: color 0.25s ease;
+}
+
+.btn-signin:hover {
+    color: #F53838;
+}
+
+.btn-signup {
+    border: 2px solid #F53838;
+    border-radius: 50px;
+    font-family: 'Rubik', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #F53838;
+    padding: 11px 42px;
+    transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.btn-signup:hover {
+    background: #F53838;
+    color: #fff;
+    box-shadow: 0 10px 25px -5px rgba(245, 56, 56, 0.4);
+    transform: translateY(-1px);
+}
+
+@media (max-width: 1100px) {
+    .nav-links {
+        gap: 28px;
+    }
+    .nav {
+        gap: 28px;
+    }
+}
+
+@media (max-width: 992px) {
+    .nav-links {
+        gap: 20px;
+    }
+    .nav {
+        gap: 20px;
+    }
+    .btn-signup {
+        padding: 10px 28px;
+    }
+    .nav-buttons {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px 0 8px;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: min(300px, 85vw);
+        height: 100vh;
+        background: #fff;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 90px 32px 40px;
+        gap: 36px;
+        box-shadow: -12px 0 40px rgba(11, 19, 42, 0.12);
+        transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 105;
+    }
+
+    .nav-toggle:checked ~ .nav {
+        right: 0;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 18px;
+        display: block;
+        padding: 10px 0;
+    }
+
+    .nav-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .btn-signup {
+        text-align: center;
+        padding: 13px 20px;
+    }
+
+    .btn-signin {
+        text-align: center;
+        padding: 12px;
+        border: 1px solid #EEEFF2;
+        border-radius: 50px;
+    }
+}
+
+@media (max-width: 320px) {
+    header {
+        padding: 14px 0 6px;
+    }
+
+    .logo {
+        font-size: 16px;
+        gap: 6px;
+    }
+
+    .logo img {
+        width: 28px;
+        height: auto;
+    }
+
+    .burger {
+        width: 36px;
+        height: 36px;
+    }
+
+    .burger span {
+        width: 22px;
+    }
+}

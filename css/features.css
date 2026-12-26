@@ -1,0 +1,157 @@
+.features {
+    padding: 40px 0 100px;
+    background: linear-gradient(180deg, #fff 0%, #F8F8F8 12%, #F8F8F8 100%);
+}
+
+.features-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.features-image {
+    flex: 1 1 48%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.features-image img {
+    width: 100%;
+    max-width: 480px;
+}
+
+.features-content {
+    max-width: 420px;
+    flex: 1 1 45%;
+}
+
+.features-content h2 {
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1.45;
+    margin-bottom: 20px;
+    color: #0B132A;
+    letter-spacing: -0.2px;
+}
+
+.features-content > p {
+    font-size: 16px;
+    color: #4F5665;
+    line-height: 1.875;
+    margin-bottom: 28px;
+}
+
+.features-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.features-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    color: #4F5665;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.features-list li:hover {
+    transform: translateX(5px);
+    color: #0B132A;
+}
+
+.check {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 992px) {
+    .features-content h2 {
+        font-size: 30px;
+    }
+
+    .features-inner {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .features {
+        padding: 30px 0 60px;
+    }
+
+    .features-inner {
+        flex-direction: column;
+        gap: 36px;
+        text-align: center;
+    }
+
+    .features-image {
+        justify-content: center;
+        order: -1;
+    }
+
+    .features-content {
+        max-width: 100%;
+    }
+
+    .features-list {
+        align-items: flex-start;
+        max-width: 320px;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .features-image img {
+        max-width: 340px;
+    }
+}
+
+@media (max-width: 480px) {
+    .features-content h2 {
+        font-size: 26px;
+    }
+
+    .features-content > p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 320px) {
+    .features {
+        padding: 20px 0 40px;
+    }
+
+    .features-content h2 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .features-content > p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .features-list {
+        gap: 12px;
+        max-width: 100%;
+    }
+
+    .features-list li {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .check {
+        width: 18px;
+        height: 18px;
+    }
+
+    .features-image img {
+        max-width: 100%;
+    }
+}
