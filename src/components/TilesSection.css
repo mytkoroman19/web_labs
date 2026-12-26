@@ -1,0 +1,27 @@
+.tiles-section {
+  padding: 32px 0 64px;
+}
+
+.tiles-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.tiles-section__actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  .tiles-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tiles-section__grid {
+    grid-template-columns: 1fr;
+  }
+}

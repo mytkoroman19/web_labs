@@ -1,18 +1,27 @@
-# Вебтехнології та вебдизайн — лабораторні роботи
+# MusicClips
 
-Митко Р. Р., група ІР-23
+Лабораторна робота №6: React.js, головна сторінка.
 
-Кожна лабораторна робота знаходиться в окремій гілці:
+## Запуск
+```
+npm install
+npm start
+```
+Сайт відкривається на http://localhost:3000
 
-| Лабораторна | Гілка |
-|---|---|
-| ЛР1 — лендінг за макетом Figma | [lab1](../../tree/lab1) |
-| ЛР2 — адаптивність та анімації | [lab2](../../tree/lab2) |
-| ЛР3 — сторінка View (JavaScript) | [lab3](../../tree/lab3) |
-| ЛР4 — сторінки Create та Edit | [lab4](../../tree/lab4) |
-| ЛР5 — REST API (Node.js + Express) | [lab5](../../tree/lab5) |
-| ЛР6 — React, головна сторінка | [lab6](../../tree/lab6) |
-| ЛР7 — React, сторінка Catalog | [lab7](../../tree/lab7) |
-| ЛР8 — React, сторінка Item, стан і фільтри | [lab8](../../tree/lab8) |
-| ЛР9 — React + axios, робота з бекендом | [lab9](../../tree/lab9) |
-| ЛР10 — Redux, сторінка кошика | [lab10](../../tree/lab10) |
+## Структура
+```
+src/
+  App.js
+  index.js
+  data/clips.js
+  pages/Home.jsx
+  components/
+    Header.jsx
+    Navigation.jsx
+    Hero.jsx
+    TilesSection.jsx
+    Tile.jsx
+    PrimaryButton.jsx
+    Footer.jsx
+```

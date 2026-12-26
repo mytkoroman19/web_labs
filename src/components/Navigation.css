@@ -1,0 +1,28 @@
+.navigation {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.navigation__link {
+  min-width: 110px;
+  padding: 9px 22px;
+  border-radius: 999px;
+  text-align: center;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navigation__link:hover {
+  background-color: var(--color-surface-2);
+  color: var(--color-text);
+}
+
+.navigation__link--active,
+.navigation__link--active:hover {
+  background-color: var(--color-accent);
+  color: #fff;
+}

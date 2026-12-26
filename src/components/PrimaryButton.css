@@ -1,0 +1,19 @@
+.primary-button {
+  padding: 13px 40px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--color-dark);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.primary-button:hover {
+  background-color: var(--color-accent);
+}
+
+.primary-button:active {
+  transform: scale(0.97);
+}

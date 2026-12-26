@@ -1,0 +1,43 @@
+.hero {
+  padding: 56px 0 40px;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.hero__image {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.hero__content {
+  padding-top: 8px;
+}
+
+.hero__title {
+  font-size: 2.4rem;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero__text {
+  color: var(--color-text-secondary);
+  font-size: 1.15rem;
+  max-width: 52ch;
+}
+
+@media (max-width: 760px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+}

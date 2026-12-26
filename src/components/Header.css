@@ -1,0 +1,28 @@
+.header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.header__logo img {
+  height: 40px;
+  width: auto;
+}
+
+@media (max-width: 640px) {
+  .header__inner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+}

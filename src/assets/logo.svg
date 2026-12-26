@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c4ce0"/>
+      <stop offset="1" stop-color="#c24bb3"/>
+    </linearGradient>
+  </defs>
+  <circle cx="20" cy="20" r="19" fill="url(#g)"/>
+  <path d="M16 11v13.2a4 4 0 1 0 2.4 3.6V15.5l8-2v8.7a4 4 0 1 0 2.4 3.6V9z" fill="#fff"/>
+  <text x="46" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1d1b2e">Music<tspan font-weight="700" fill="#6c4ce0">Clips</tspan></text>
+</svg>
