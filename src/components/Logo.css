@@ -1,0 +1,15 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo__icon {
+  width: 20px;
+  height: 20px;
+}
+
+.logo__text {
+  font-family: var(--font-heading);
+  font-size: 15px;
+}
