@@ -1,18 +1,28 @@
-# Вебтехнології та вебдизайн — лабораторні роботи
+# MusicClips – лабораторна 8: сторінка Item, стан і фільтри (React)
 
-Митко Р. Р., група ІР-23
+## Запуск
 
-Кожна лабораторна робота знаходиться в окремій гілці:
+```
+npm install
+npm start
+```
 
-| Лабораторна | Гілка |
-|---|---|
-| ЛР1 — лендінг за макетом Figma | [lab1](../../tree/lab1) |
-| ЛР2 — адаптивність та анімації | [lab2](../../tree/lab2) |
-| ЛР3 — сторінка View (JavaScript) | [lab3](../../tree/lab3) |
-| ЛР4 — сторінки Create та Edit | [lab4](../../tree/lab4) |
-| ЛР5 — REST API (Node.js + Express) | [lab5](../../tree/lab5) |
-| ЛР6 — React, головна сторінка | [lab6](../../tree/lab6) |
-| ЛР7 — React, сторінка Catalog | [lab7](../../tree/lab7) |
-| ЛР8 — React, сторінка Item, стан і фільтри | [lab8](../../tree/lab8) |
-| ЛР9 — React + axios, робота з бекендом | [lab9](../../tree/lab9) |
-| ЛР10 — Redux, сторінка кошика | [lab10](../../tree/lab10) |
+Сайт відкриється на http://localhost:3000
+
+- `/` – головна сторінка
+- `/catalog` – каталог кліпів (фільтри, пошук)
+- `/catalog/:id` – сторінка одного кліпа
+
+## Структура
+
+```
+src/
+  components/   Header, Navigation, Logo, SocialLinks, Hero, PromoGrid, GenreCarousel,
+                YouMayLike, ClipCard, FilterBar, Pager, PrimaryButton, Select, Input,
+                RatingStars, Icons, Footer (+ css)
+  pages/        Home, Catalog, ClipPage, ComingSoon
+  context/      ClipsContext.jsx (useState + useContext)
+  data/         clips.js, home.js
+  utils/        format.js, filterClips.js
+  assets/       картинки (svg)
+```

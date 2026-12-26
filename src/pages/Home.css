@@ -1,0 +1,21 @@
+.home {
+  background-color: var(--color-surface);
+}
+
+.home .container {
+  max-width: 1040px;
+  padding-bottom: 44px;
+  background-color: var(--color-bg);
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.home__content {
+  padding: 22px 64px 0;
+}
+
+@media (max-width: 760px) {
+  .home__content {
+    padding: 18px 16px 0;
+  }
+}

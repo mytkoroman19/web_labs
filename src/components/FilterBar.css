@@ -1,0 +1,58 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 18px 22px;
+  padding: 18px 0 18px;
+}
+
+.filter-bar .select__field {
+  width: 140px;
+}
+
+.filter-bar__label {
+  font-size: 12px;
+}
+
+.filter-bar__range {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.filter-bar__dash {
+  width: 24px;
+  height: 1px;
+  margin-bottom: 17px;
+  background-color: #cfcfcf;
+}
+
+.filter-bar__rating {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-bar__stars {
+  display: flex;
+  align-items: center;
+  height: 34px;
+}
+
+.filter-bar__checkbox {
+  width: 15px;
+  height: 15px;
+  margin-right: 10px;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.filter-bar__actions {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.filter-bar__actions .button {
+  height: 34px;
+}

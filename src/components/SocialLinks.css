@@ -1,0 +1,15 @@
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.social-links__link {
+  display: flex;
+  color: var(--color-text);
+  transition: opacity 0.2s;
+}
+
+.social-links__link:hover {
+  opacity: 0.6;
+}

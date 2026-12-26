@@ -1,0 +1,32 @@
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input__label {
+  font-size: 12px;
+}
+
+.input__field {
+  width: 96px;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  font-size: 12px;
+}
+
+.input__field--wide {
+  width: 290px;
+}
+
+.input__field:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.input__field::placeholder {
+  color: #c8c8c8;
+}
