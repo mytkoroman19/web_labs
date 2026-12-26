@@ -1,0 +1,19 @@
+.pager {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.pager__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #c9c9c9;
+}
+
+.pager__dot--active {
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-text);
+}

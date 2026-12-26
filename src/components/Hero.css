@@ -1,0 +1,44 @@
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 400px;
+  background-size: cover;
+  background-position: right center;
+  background-color: #b3a5a2;
+}
+
+.hero__content {
+  max-width: 380px;
+  margin-left: 8%;
+  color: #ffffff;
+}
+
+.hero__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+.hero__text {
+  font-size: 12px;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 26px;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 340px;
+    background-position: 12% center;
+  }
+
+  .hero__content {
+    margin: 0 20px;
+  }
+
+  .hero__title {
+    font-size: 28px;
+  }
+}
