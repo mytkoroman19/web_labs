@@ -1,0 +1,110 @@
+header {
+    padding: 40px 0 20px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #0B132A;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4F5665;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #F53838;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.btn-signin {
+    text-decoration: none;
+    background: none;
+    border: none;
+    font-family: 'Rubik', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0B132A;
+    cursor: pointer;
+}
+
+.btn-signin:hover {
+    color: #F53838;
+}
+
+.btn-signup {
+    text-decoration: none;
+    background: none;
+    border: 2px solid #F53838;
+    border-radius: 50px;
+    font-family: 'Rubik', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #F53838;
+    padding: 10px 45px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-signup:hover {
+    background: #F53838;
+    color: #fff;
+}
+
+.burger__menu {
+    display: none;
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: aqua;
+}
+.burger__menu span {
+    position: absolute;
+    width: 30px;
+    height: 3px;
+    background-color: #0B132A;
+    left: 5px;
+}
+.burger__menu span:nth-child(1) {
+    transform: translateY(-10px);
+}
+.burger__menu span:nth-child(3) {
+    transform: translateY(10px);
+}
+@media (max-width: 320px) {
+    .burger__menu {
+        display: block;
+    }
+
+    .menu {
+        position: absolute;
+        left: 0;
+        top: 0;
+        background-color: #F53838;
+    }
+}

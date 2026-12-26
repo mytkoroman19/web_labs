@@ -1,0 +1,28 @@
+.subscribe-section {
+    padding: 50px 0 80px;
+    background: linear-gradient(to bottom, #fff 50%, #F8F8F8 50%);
+}
+
+.subscribe-box {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 50px rgba(0, 0, 0, 0.09);
+    padding: 58px 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.subscribe-text h3 {
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    max-width: 380px;
+}
+
+.subscribe-text p {
+    font-size: 16px;
+    color: #4F5665;
+}

@@ -1,0 +1,89 @@
+.testimonials {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.section-sub {
+    font-size: 16px;
+    color: #4F5665;
+    max-width: 555px;
+    margin: 0 auto 50px;
+    line-height: 1.875;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    border: 2px solid #DDDDDD;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+    flex: 1;
+    max-width: 350px;
+}
+.card:hover {
+    border-color: #F53838;
+    box-shadow: 0 7px 29px 0 rgba(245, 56, 56, 0.18);
+    transition: 0.8s;
+}
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-info strong {
+    font-size: 16px;
+    color: #0B132A;
+}
+
+.user-info span {
+    font-size: 14px;
+    color: #4F5665;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    font-size: 15px;
+    color: #0B132A;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.star {
+    color: #F9AE2B;
+}
+
+.card p {
+    font-size: 15px;
+    color: #4F5665;
+    line-height: 1.7;
+}
+
