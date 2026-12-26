@@ -1,0 +1,19 @@
+.coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.coming-soon__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 34px;
+}
+
+.coming-soon__text {
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}

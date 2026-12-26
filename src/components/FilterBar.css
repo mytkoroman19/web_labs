@@ -1,0 +1,53 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 18px 26px;
+  padding: 18px 0 26px;
+}
+
+.filter-bar__label {
+  font-size: 12px;
+}
+
+.filter-bar__range {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.filter-bar__dash {
+  width: 36px;
+  height: 1px;
+  margin-bottom: 17px;
+  background-color: #cfcfcf;
+}
+
+.filter-bar__rating {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filter-bar__stars {
+  display: flex;
+  align-items: center;
+  height: 34px;
+  cursor: pointer;
+}
+
+.filter-bar__checkbox {
+  width: 15px;
+  height: 15px;
+  margin-right: 10px;
+  accent-color: var(--color-accent);
+}
+
+.filter-bar__apply {
+  margin-left: auto;
+}
+
+.filter-bar__apply .button {
+  min-width: 96px;
+  height: 34px;
+}

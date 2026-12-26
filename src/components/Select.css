@@ -1,0 +1,40 @@
+.select {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.select__label {
+  font-size: 12px;
+}
+
+.select__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select__field {
+  appearance: none;
+  width: 150px;
+  height: 34px;
+  padding: 0 32px 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.select__field:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.select__control svg {
+  position: absolute;
+  right: 12px;
+  pointer-events: none;
+  color: var(--color-muted);
+}
